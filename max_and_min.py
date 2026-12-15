@@ -18,3 +18,4 @@ def nc_min (nums):
 print (nc_min ([3, 9, 5, 7]))
 
 print (nc_max([]))
+
