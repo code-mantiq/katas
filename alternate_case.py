@@ -1,12 +1,14 @@
 def alternate_case (string):
 
+    all_characters = ""
+
     for i, char in enumerate(string):
         if i % 2 == 0:
-            return char.upper()
+            all_characters += char.upper()
         else:
-            return char.lower()
+            all_characters += char.lower()
 
-    return string
+    return all_characters
 
 
 
